@@ -1,5 +1,5 @@
 //Extract this into the ShowMyNet(). They are compatible!
-//Better below the Console.WriteLine("\nUDP statistics:");
+//Better below the Console.WriteLine("\nUDP statistics:") block;
 Console.ForegroundColor = ConsoleColor.DarkCyan;
 Console.WriteLine("\nUDP listening ports:");
 Console.ResetColor();
@@ -16,4 +16,5 @@ IPEndPoint[] tcpListeners = tcp_properties.GetActiveTcpListeners();
         {
 
             Console.WriteLine("{0,-20}", endpoint.ToString());
+
         }
